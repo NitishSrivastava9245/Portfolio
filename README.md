@@ -4,7 +4,7 @@ This is my personal portfolio website created using **HTML and Bootstrap**.
 It shows my skills, projects, certifications, and contact details.
 
 ## Live Website
-👉 https://nitishsrivastava9245.github.io/portfolio/
+👉 https://nitishsrivastava9245.github.io/Portfolio/
 
 ## Technologies Used
 - HTML  
